@@ -36,7 +36,7 @@ A modern, responsive web application developed for the Republic of Azerbaijan's 
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/gulanahacizada/Azerbaijan-E-visa.git
    ```
 
 2. Navigate to the project directory:
