@@ -1,0 +1,12 @@
+# robots.txt is a file that tells search engine crawlers which pages or sections of a website they are allowed to crawl.
+# It helps control crawler traffic and prevent indexing of sensitive or duplicate content.
+# Lines starting with # are comments and are ignored by crawlers.
+
+# Allow all web crawlers to access all pages by default
+User-agent: *
+
+# Disallow crawling of the /admin directory to prevent indexing of administrative pages
+Disallow: /admin
+
+# Specify the location of the sitemap to help search engines discover all pages
+Sitemap: https://azerbaijan-evisa.org/sitemap.xml

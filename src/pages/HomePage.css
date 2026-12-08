@@ -1,0 +1,29 @@
+
+.hero-content {
+  background-image:
+    linear-gradient(
+      rgba(15, 23, 42, 0.35),
+      rgba(15, 23, 42, 0.35)
+    ),
+    /* url('/src/images/newform.jpeg'); */
+    url('/src/images/Cover-photo.jpeg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* @media (max-width: 767px) {
+  .hero-content {
+    background-image:
+      linear-gradient(
+        rgba(15, 23, 42, 0.35),
+        rgba(15, 23, 42, 0.35)
+      ),
+      url('/src/images/flame11.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+} */

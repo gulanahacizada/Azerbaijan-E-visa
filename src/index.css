@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* global.css */
+html {
+  overflow-y: scroll; /* scrollbar üçün yer həmişə */
+}
+
+/* scroll bar görünməz etmək */
+html::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+
+
